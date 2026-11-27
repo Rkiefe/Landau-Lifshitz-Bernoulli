@@ -11,4 +11,4 @@ This repository holds a minimal code example of how to run a micromagnetic simul
 After the execution is concluded, the user will have a `fig.png` with the hysteresis loop.
 
 ## Femeko.jl
-This minimal code example relies on my comprehensive Finite-Element repository [Femeko.jl](https://codeberg.org/rkiefe/femeko.jl), which we include its `src/` here for connivance.
+This minimal code example relies on my comprehensive Finite-Element repository [Femeko.jl](https://codeberg.org/rkiefe/femeko.jl), which we include its `src/` here for convenience.
