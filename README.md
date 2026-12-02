@@ -2,13 +2,25 @@
 This repository holds a minimal code example of how to run a micromagnetic simulation following the LLBe equation, with the hybrid Finite-Element/Boundary-Element method.
 
 ## Instructions
-- Open the julia Repl
-- Press ']' key to switch to the package manager "pkg >"
-- Run `add Gmsh LinearAlgebra SparseArrays StaticArrays IterativeSolvers Dierckx DelimitedFiles`
-- Clone this repo
-- Open a terminal, move to the repo directory and run `julia main.jl`
 
-After the execution is concluded, the user will have a `fig.png` with the hysteresis loop.
+### GMSH
+Download the gmsh sdk
+```
+wget http://gmsh.info/bin/Linux/gmsh-4.15.0-Linux64-sdk.tgz
+```
+unzip
+```
+tar -xzf gmsh-4.15.0-Linux64-sdk.tgz
+```
+and gmsh is ready to use.
 
-## Femeko.jl
-This minimal code example relies on my comprehensive Finite-Element repository [Femeko.jl](https://codeberg.org/rkiefe/femeko.jl), which we include its `src/` here for convenience.
+### Eigen
+
+Update your clone of this repository to include Eigen
+`git submodule update --init --recursive`
+
+### Run
+`make run`
+
+### Output
+The applied field sweep is stored in H.txt, and the projected average magnetization of the material is stored in M.txt.
