@@ -3,6 +3,12 @@ This repository holds a minimal code example of how to run a micromagnetic simul
 
 ## Instructions
 
+### Requirements
+This implementation was pre-compiled for Ubuntu 24.04.
+External packages:
+- GMSH
+- Eigen
+
 ### GMSH
 Download the gmsh sdk
 ```
